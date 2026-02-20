@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adult Fun - Turn Game</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Adult Fun: Couples Turn Game</h1>
+      <p class="subtitle">A playful, consent-first activity picker for two adults.</p>
+
+      <section class="card">
+        <h2>Session Setup</h2>
+        <div class="grid">
+          <label>
+            Partner A name
+            <input id="partnerA" type="text" value="Alex" />
+          </label>
+          <label>
+            Partner B name
+            <input id="partnerB" type="text" value="Sam" />
+          </label>
+          <label>
+            Number of rounds
+            <input id="rounds" type="number" min="1" max="30" value="8" />
+          </label>
+          <label>
+            Intensity
+            <select id="intensity">
+              <option value="tease">Tease</option>
+              <option value="spicy" selected>Spicy</option>
+              <option value="wild">Wild</option>
+            </select>
+          </label>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Consent & Boundaries</h2>
+        <p class="small">Only do activities that both partners actively agree to. Use “skip” at any time.</p>
+        <div class="chips" id="boundaries"></div>
+      </section>
+
+      <section class="actions">
+        <button id="startBtn">Start Game</button>
+        <button id="nextBtn" disabled>Next Turn</button>
+        <button id="skipBtn" disabled>Skip Activity</button>
+        <button id="resetBtn">Reset</button>
+      </section>
+
+      <section class="card result" id="resultCard" hidden>
+        <h2 id="turnTitle">Turn 1</h2>
+        <p id="actorText"></p>
+        <p id="activityText"></p>
+        <p id="roundText" class="small"></p>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
